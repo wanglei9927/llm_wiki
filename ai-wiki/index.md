@@ -8,8 +8,8 @@
 ## 概览
 
 - 主题：AI 学习笔记
-- 素材总数：58
-- Wiki 页面总数：122
+- 素材总数：59
+- Wiki 页面总数：124
 - 总览页：[[overview]]
 
 ---
@@ -26,6 +26,7 @@
 - [[LangGraph]] - 用图结构组织和管理 AI 工作流的编排框架
 - [[RAG 知识库]] - 检索增强生成技术，让 AI 基于特定知识回答问题
 - [[AI Agent 智能体]] - 能够感知环境、推理、制定计划、决策并自主行动的 AI 系统
+- [[FDE（前线部署工程师）]] - 驻扎客户现场、填补产品与需求鸿沟的工程师
 - [[MCP 模型上下文协议]] - AI 与外部工具/数据的标准化交互协议
 - [[Cursor]] - 专为编程打造的 AI IDE，一句话生成完整网站
 - [[Dify]] - 低代码 AI 开发平台，拖拉拽构建智能体和知识库
@@ -151,10 +152,11 @@
 - [[iPhoneMirror 投屏工具]] - iPhoneMirror：Windows 上 iPhone/iPad 投屏，USB + AirPlay + OBS
 - [[OpenCodeReview 代码评审工具]] - OpenCodeReview：阿里 AI 代码评审工具，确定性工程 × LLM Agent
 
-### 工程实战类（2 篇）
+### 工程实战类（3 篇）
 
 - [[CodeArts Telegram 桥]] - CodeArts Telegram Bridge：把手机变成 CodeArts 远程终端
 - [[wiki-summarize 知识库梳理技能]] - wiki-summarize：知识库整体盘点与 SUMMARY.md 生成技能
+- [[FDE 前线部署工程师指南]] - FDE 前线部署工程师指南：范冰开源书，AI 时代的客户价值交付秘籍
 
 ### 工具与效率类（4 篇）
 

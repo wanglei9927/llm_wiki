@@ -37,6 +37,7 @@
 - **网络协议与基础设施**：Protocol Explorer 逐包可视化教学（DNS→TCP→TLS→HTTP）
 - **开源生态盘点**：Google 开源 2,892 仓库地图（AI Agent / 基础库 / 工程文化）
 - **英语学习**：阅读能力的方法论、课程调研与资源清单（Awesome English），覆盖听说读写 + AI 工具
+- **AI 落地与交付**：FDE（前线部署工程师）岗位指南——定义、起源（Palantir）、GenAI 爆发、三层特质与五层工具箱
 
 ---
 
@@ -46,8 +47,8 @@
 
 | 类型 | 数量 | 入口 |
 |------|------|------|
-| 素材摘要 | 58 | `wiki/sources/` 目录 |
-| 实体页 | 52 | `wiki/entities/` 目录 |
+| 素材摘要 | 59 | `wiki/sources/` 目录 |
+| 实体页 | 53 | `wiki/entities/` 目录 |
 | 主题页 | 8 | `wiki/topics/` 目录 |
 | 对比分析 | 0 | `wiki/comparisons/` 目录 |
 | 综合分析 | 4 | `wiki/synthesis/` 目录 |
@@ -56,6 +57,7 @@
 
 ## 最近更新
 
+- **2026-12-08**：收录范冰开源书《前线部署工程师（FDE）》（README + 第1-3章，108.9KB）：FDE 定义（驻场填「产品能做的事」与「客户需要的事」的鸿沟）、95% GenAI 项目无财务回报、岗位一年涨 729%、三层特质 + 五层工具箱；新增 1 篇摘要 + 1 个实体页（FDE），知识库达到 59 篇素材
 - **2026-11-25**：收录 @Huahuazo 推文「追 AI 前沿的 7 个一手渠道」：AI News / The Batch / HF Papers / alphaXiv / arXiv / LMArena / Artificial Analysis；新增 1 篇摘要，补入「工具集」，知识库达到 58 篇素材
 - **2026-11-22**：收录 iPhoneMirror（Windows 上 iPhone/iPad 投屏，1,961★）：USB + AirPlay 双通道、多设备、OBS 友好，定位为 iOS 版 scrcpy；新增 1 篇摘要 + 1 个实体页，补入「工具集」，知识库达到 57 篇素材
 - **2026-11-18**：收录 Awesome English（英语学习资源清单，4,571★）+ 新建「英语学习」主题页打通已有英语内容（阅读能力 + 课程调研 + 双语精读）：新增 1 篇摘要 + 1 个实体页 + 1 个主题页，知识库达到 56 篇素材
